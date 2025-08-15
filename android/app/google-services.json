@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1036510496378",
+    "project_id": "store-inventory-tracker",
+    "storage_bucket": "store-inventory-tracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036510496378:android:1d2093b6f8904673e29dc3",
+        "android_client_info": {
+          "package_name": "com.example.store_inventory_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA31RvnuienhywsWcgI0S_4KbOhflYwDE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
